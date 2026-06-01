@@ -1,0 +1,183 @@
+Machine Learning,3,AI,3
+Deep Learning,4,AI,4
+Computer Vision,3,AI,4
+Natural Language Processing,3,AI,3
+Reinforcement Learning,4,AI,5
+AI Ethics,2,AI,2
+Robotics Fundamentals,3,AI,4
+Neural Networks,3,AI,3
+Pattern Recognition,3,AI,4
+AI in Healthcare,3,AI,3
+Web Development Basics,3,Web,2
+Frontend Development,3,Web,2
+Backend Development,4,Web,3
+Spring Boot,4,Web,3
+Microservices Architecture,4,Web,4
+Cloud Computing,3,Web,3
+REST API Design,3,Web,3
+Full Stack Development,4,Web,4
+Web Security,3,Web,3
+UI/UX Design,2,Web,2
+Data Structures,3,Data,3
+Database Systems,3,Data,2
+Big Data Analytics,4,Data,4
+Data Mining,3,Data,3
+Data Warehousing,3,Data,3
+Business Intelligence,3,Data,2
+Statistical Analysis,3,Data,3
+Predictive Modeling,4,Data,4
+Data Visualization,2,Data,2
+SQL Programming,3,Data,2
+Advanced Machine Learning,4,AI,5
+Speech Recognition,3,AI,4
+Autonomous Systems,4,AI,5
+AI for Finance,3,AI,3
+Image Processing,3,AI,4
+Cognitive Computing,3,AI,4
+Expert Systems,3,AI,3
+Intelligent Systems Design,4,AI,4
+AI for IoT,3,AI,3
+Quantum Computing Basics,3,AI,4
+ReactJS Development,3,Web,3
+Angular Framework,3,Web,3
+NodeJS Programming,3,Web,3
+Web Application Security,3,Web,4
+DevOps Fundamentals,3,Web,3
+Docker & Kubernetes,4,Web,4
+Serverless Architecture,3,Web,3
+API Gateway Design,3,Web,3
+Web Performance Optimization,3,Web,3
+Progressive Web Apps,3,Web,2
+Advanced SQL,3,Data,3
+NoSQL Databases,3,Data,3
+Data Engineering,4,Data,4
+Hadoop Ecosystem,4,Data,4
+Apache Spark,4,Data,4
+Time Series Analysis,3,Data,3
+Data Governance,2,Data,2
+ETL Processes,3,Data,3
+Python for Data Science,3,Data,3
+R Programming,3,Data,3
+Deep Reinforcement Learning,4,AI,5
+Generative AI,4,AI,5
+AI for Cybersecurity,3,AI,4
+Bioinformatics AI,3,AI,4
+AI for Robotics,4,AI,4
+Mobile Web Development,3,Web,3
+Advanced Java Programming,3,Web,3
+GraphQL APIs,3,Web,3
+Web3 Fundamentals,3,Web,4
+Blockchain Development,4,Web,4
+Advanced Data Analytics,4,Data,4
+Machine Learning Ops,4,Data,4
+Data Ethics,2,Data,2
+Cloud Data Platforms,3,Data,3
+Data Lake Architecture,4,Data,4
+AI Strategy & Management,3,AI,3
+Human-Computer Interaction,3,AI,3
+Web Accessibility,2,Web,2
+Cybersecurity Fundamentals,3,Web,3
+Information Retrieval,3,AI,3
+Digital Marketing Analytics,3,Data,2
+Computer Networks,3,Web,3
+Operating Systems,3,Web,3
+Software Engineering,3,Web,3
+Discrete Mathematics,3,Data,3
+Linear Algebra for AI,3,AI,4
+Probability & Statistics,3,Data,3
+Advanced Algorithms,4,Data,5
+Natural Computing,3,AI,4
+Secure Coding Practices,3,Web,3
+Big Data Visualization,3,Data,3
+AI for Smart Cities,3,AI,3
+Advanced Cloud Computing,4,Web,4
+IoT Systems,3,AI,3
+Database Optimization,3,Data,3
+AI Systems Design,4,AI,4
+Advanced Robotics,4,AI,5
+AI Hardware Acceleration,3,AI,4
+Explainable AI,3,AI,3
+AI Risk Management,3,AI,3
+AI Product Development,3,AI,3
+AI for Healthcare Systems,4,AI,4
+Advanced Computer Vision,4,AI,5
+AI-driven Analytics,3,AI,3
+AI Software Engineering,4,AI,4
+Modern JavaScript,3,Web,3
+Advanced ReactJS,4,Web,4
+NextJS Development,3,Web,3
+VueJS Framework,3,Web,3
+Web Systems Architecture,4,Web,4
+Cloud Web Applications,4,Web,4
+Advanced Backend Systems,4,Web,4
+Web Engineering Practices,3,Web,3
+E-Commerce Development,3,Web,3
+Web Application Monitoring,3,Web,3
+Data Analytics with R,3,Data,3
+Advanced Statistical Modeling,4,Data,4
+AI-powered Data Analytics,4,Data,4
+Cloud Data Engineering,4,Data,4
+Enterprise Data Systems,3,Data,3
+Data Security Management,3,Data,3
+Data Strategy & Governance,3,Data,3
+Big Data Systems Design,4,Data,4
+Applied Data Engineering,4,Data,4
+AI-enabled Data Platforms,4,Data,4
+Intelligent Automation,3,AI,3
+AI & Machine Ethics,3,AI,3
+Advanced Neural Systems,4,AI,5
+AI Decision Science,3,AI,4
+Cognitive AI Systems,4,AI,4
+AI Simulation & Modeling,3,AI,4
+AI Cloud Integration,4,AI,4
+AI Optimization Techniques,4,AI,5
+AI Performance Tuning,3,AI,4
+AI in Cyber Defense,4,AI,4
+Web Security Architecture,4,Web,4
+Advanced API Development,3,Web,3
+Cloud Native Web Systems,4,Web,4
+Web Automation Testing,3,Web,3
+Distributed Web Systems,4,Web,4
+Scalable Web Applications,4,Web,4
+Enterprise Web Solutions,4,Web,4
+Web Infrastructure Design,3,Web,3
+Web API Integration,3,Web,3
+Advanced UI Engineering,3,Web,3
+Data Analysis Techniques,3,Data,3
+Big Data Optimization,4,Data,4
+Data Platform Engineering,4,Data,4
+Data Modeling & Design,3,Data,3
+Advanced Data Visualization,3,Data,3
+AI in Business Intelligence,3,Data,3
+Data Systems Architecture,4,Data,4
+High Performance Data Systems,4,Data,5
+AI for Smart Systems,3,AI,3
+AI Software Deployment,3,AI,3
+AI Application Development,3,AI,3
+AI Model Engineering,4,AI,4
+AI Computational Models,4,AI,5
+AI in Financial Systems,3,AI,3
+AI Algorithm Design,4,AI,5
+AI Infrastructure Systems,4,AI,4
+AI Systems Optimization,4,AI,5
+AI Engineering Capstone,4,AI,5
+Modern Web Programming,3,Web,3
+Web Architecture Patterns,3,Web,3
+Cloud Web Security,3,Web,4
+Full Stack Architecture,4,Web,4
+Advanced DevOps Practices,4,Web,4
+API Microservices,3,Web,3
+Web Containerization,3,Web,3
+Cloud Web DevOps,4,Web,4
+Web Engineering Capstone,4,Web,4
+Enterprise Cloud Applications,4,Web,4
+Advanced Data Systems,4,Data,4
+Applied Big Data,4,Data,4
+Data Engineering Capstone,4,Data,4
+Predictive Data Systems,4,Data,4
+Advanced Analytics Systems,4,Data,4
+Cloud Data Applications,4,Data,4
+Data Automation Engineering,3,Data,3
+Advanced Data Security,3,Data,4
+Data Systems Deployment,3,Data,3
+Enterprise Data Capstone,4,Data,4

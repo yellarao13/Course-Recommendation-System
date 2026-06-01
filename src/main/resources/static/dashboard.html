@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+<script>
+if(!localStorage.getItem("auth")) {
+    window.location = "login.html";
+}
+</script>
+
+<div class="sidebar">
+    <h2>🎓 RGMCET</h2>
+    <button onclick="show('add')">Add Student</button>
+    <button onclick="show('rec')">Recommendations</button>
+</div>
+
+<div class="main">
+
+<div class="topbar">
+    <h3>Course Recommendation System</h3>
+    <button class="action" onclick="logout()">Logout</button>
+</div>
+
+<!-- ADD -->
+<div id="add" class="card">
+<h2>Add Student</h2>
+
+<input id="name" placeholder="Name">
+<input id="gpa" placeholder="GPA">
+
+<select id="interest">
+<option>AI</option>
+<option>Web</option>
+<option>Data</option>
+</select>
+
+<input id="credits" placeholder="Max Credits">
+
+<button class="action" onclick="addStudent()">Add</button>
+</div>
+
+<!-- RECOMMEND -->
+<div id="rec" class="card" style="display:none;">
+<h2>Recommendations</h2>
+
+<select id="list"></select>
+<button class="action" onclick="getRec()">Generate</button>
+
+<div id="out"></div>
+</div>
+
+</div>
+
+<script>
+
+// SWITCH
+function show(x) {
+    document.getElementById("add").style.display = "none";
+    document.getElementById("rec").style.display = "none";
+    document.getElementById(x).style.display = "block";
+}
+
+// LOGOUT
+function logout() {
+    localStorage.removeItem("auth");
+    window.location = "login.html";
+}
+
+// LOAD STUDENTS
+window.onload = load;
+
+function load() {
+    fetch("/api/students")
+    .then(r => r.json())
+    .then(data => {
+        let list = document.getElementById("list");
+        list.innerHTML = "";
+
+        data.forEach(s => {
+            list.innerHTML += `<option value="${s.id}">${s.name}</option>`;
+        });
+    });
+}
+
+// ADD STUDENT
+function addStudent() {
+
+    let s = {
+        name: document.getElementById("name").value,
+        gpa: parseFloat(document.getElementById("gpa").value),
+        interest: document.getElementById("interest").value,
+        maxCredits: parseInt(document.getElementById("credits").value)
+    };
+
+    fetch("/api/addStudent", {
+        method: "POST",
+        headers: {"Content-Type":"application/json"},
+        body: JSON.stringify(s)
+    }).then(() => {
+        alert("Added");
+        load();
+    });
+}
+
+// GET RECOMMENDATIONS
+function getRec() {
+
+    let id = document.getElementById("list").value;
+
+    fetch("/api/recommend/" + id)
+    .then(r => r.json())
+    .then(data => {
+
+        let out = document.getElementById("out");
+        out.innerHTML = "";
+
+        data.courses.forEach(c => {
+            out.innerHTML += `
+            <div class="course">
+                <h3>${c.name}</h3>
+                <p>Credits: ${c.credits}</p>
+                <p>Difficulty: ${c.difficulty}</p>
+            </div>`;
+        });
+
+        out.innerHTML += `
+        <div class="course">
+            Total Workload: ${data.totalWorkload}<br>
+            ${data.riskMessage}
+        </div>`;
+    });
+}
+
+</script>
+
+</body>
+</html>
